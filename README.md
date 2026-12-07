@@ -11,4 +11,4 @@ Desenvolvedor Mobile Android em formação pelo SENAI (Curso de Desenvolvimento 
 **🛠️ Tecnologias e Ferramentas**
 `Android Studio` • `Java` • `Kotlin` • `XML` • `Firebase` • `MIT App Inventor` • `Git & GitHub`
 
-📫 **Vamos nos conectar!** 
+📫 **Vamos nos conectar!** https://github.com/cledimanara-dev
